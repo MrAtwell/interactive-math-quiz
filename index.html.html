@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Math Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Interactive Math Quiz</h1>
+    <div class="section">
+        <div class="question">
+            <label for="q1">1. What is 12 + 12?</label>
+            <input type="text" id="q1" autocomplete="off">
+            <button onclick="checkAnswer('q1', answerKey.q1)">Check</button>
+            <span id="feedback-q1" class="feedback"></span>
+            <button onclick="showSolution('solution-q1')">Show Solution</button>
+            <span id="solution-q1" class="solution">12 + 12 = 24</span>
+        </div>
+        <div class="question">
+            <label for="q2">2. What is 48 ÷ 2?</label>
+            <input type="text" id="q2" autocomplete="off">
+            <button onclick="checkAnswer('q2', answerKey.q2)">Check</button>
+            <span id="feedback-q2" class="feedback"></span>
+            <button onclick="showSolution('solution-q2')">Show Solution</button>
+            <span id="solution-q2" class="solution">48 ÷ 2 = 24</span>
+        </div>
+        <div class="question">
+            <label for="q3">3. What is 17 × 3?</label>
+            <input type="text" id="q3" autocomplete="off">
+            <button onclick="checkAnswer('q3', answerKey.q3)">Check</button>
+            <span id="feedback-q3" class="feedback"></span>
+            <button onclick="showSolution('solution-q3')">Show Solution</button>
+            <span id="solution-q3" class="solution">17 × 3 = 51</span>
+        </div>
+        <div class="question">
+            <label for="q4">4. What is 12 × 8?</label>
+            <input type="text" id="q4" autocomplete="off">
+            <button onclick="checkAnswer('q4', answerKey.q4)">Check</button>
+            <span id="feedback-q4" class="feedback"></span>
+            <button onclick="showSolution('solution-q4')">Show Solution</button>
+            <span id="solution-q4" class="solution">12 × 8 = 96</span>
+        </div>
+        <div class="question">
+            <label for="q5">5. What is 3²?</label>
+            <input type="text" id="q5" autocomplete="off">
+            <button onclick="checkAnswer('q5', answerKey.q5)">Check</button>
+            <span id="feedback-q5" class="feedback"></span>
+            <button onclick="showSolution('solution-q5')">Show Solution</button>
+            <span id="solution-q5" class="solution">3² = 9</span>
+        </div>
+        <div class="question">
+            <label for="q6">6. What is 1⁰?</label>
+            <input type="text" id="q6" autocomplete="off">
+            <button onclick="checkAnswer('q6', answerKey.q6)">Check</button>
+            <span id="feedback-q6" class="feedback"></span>
+            <button onclick="showSolution('solution-q6')">Show Solution</button>
+            <span id="solution-q6" class="solution">1⁰ = 1</span>
+        </div>
+        <div class="question">
+            <label for="q7">7. What is 5²?</label>
+            <input type="text" id="q7" autocomplete="off">
+            <button onclick="checkAnswer('q7', answerKey.q7)">Check</button>
+            <span id="feedback-q7" class="feedback"></span>
+            <button onclick="showSolution('solution-q7')">Show Solution</button>
+            <span id="solution-q7" class="solution">5² = 25</span>
+        </div>
+        <div class="question">
+            <label for="q8">8. What is the cube root of 512?</label>
+            <input type="text" id="q8" autocomplete="off">
+            <button onclick="checkAnswer('q8', answerKey.q8)">Check</button>
+            <span id="feedback-q8" class="feedback"></span>
+            <button onclick="showSolution('solution-q8')">Show Solution</button>
+            <span id="solution-q8" class="solution">∛512 = 8</span>
+        </div>
+        <div class="question">
+            <label for="q9">9. What is 142 ÷ 2?</label>
+            <input type="text" id="q9" autocomplete="off">
+            <button onclick="checkAnswer('q9', answerKey.q9)">Check</button>
+            <span id="feedback-q9" class="feedback"></span>
+            <button onclick="showSolution('solution-q9')">Show Solution</button>
+            <span id="solution-q9" class="solution">142 ÷ 2 = 71</span>
+        </div>
+        <div class="question">
+            <label for="q10">10. What is 25 × 1?</label>
+            <input type="text" id="q10" autocomplete="off">
+            <button onclick="checkAnswer('q10', answerKey.q10)">Check</button>
+            <span id="feedback-q10" class="feedback"></span>
+            <button onclick="showSolution('solution-q10')">Show Solution</button>
+            <span id="solution-q10" class="solution">25 × 1 = 25</span>
+        </div>
+        <div class="question">
+            <label for="q11">11. What is 5 × 5?</label>
+            <input type="text" id="q11" autocomplete="off">
+            <button onclick="checkAnswer('q11', answerKey.q11)">Check</button>
+            <span id="feedback-q11" class="feedback"></span>
+            <button onclick="showSolution('solution-q11')">Show Solution</button>
+            <span id="solution-q11" class="solution">5 × 5 = 25</span>
+        </div>
+        <div class="question">
+            <label for="q12">12. What is 3 × 3?</label>
+            <input type="text" id="q12" autocomplete="off">
+            <button onclick="checkAnswer('q12', answerKey.q12)">Check</button>
+            <span id="feedback-q12" class="feedback"></span>
+            <button onclick="showSolution('solution-q12')">Show Solution</button>
+            <span id="solution-q12" class="solution">3 × 3 = 9</span>
+        </div>
+        <div class="question">
+            <label for="q13">13. What is 1 × 1?</label>
+            <input type="text" id="q13" autocomplete="off">
+            <button onclick="checkAnswer('q13', answerKey.q13)">Check</button>
+            <span id="feedback-q13" class="feedback"></span>
+            <button onclick="showSolution('solution-q13')">Show Solution</button>
+            <span id="solution-q13" class="solution">1 × 1 = 1</span>
+        </div>
+        <div class="button-row">
+            <button onclick="checkAll(1)">Check All</button>
+            <button onclick="resetAll(1)">Reset Section</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
